@@ -5,19 +5,19 @@ const testimonials = [
   {
     name: "Sarah M.",
     location: "Cheltenham",
-    quote: "Tom was fantastic. He fixed a leak that two other plumbers couldn't identify. He's professional, clean, and his pricing is very fair.",
+    quote: "Tom's technical diagnostic skills are exceptional. He resolved an intricate drainage issue that multiple previously engaged firms failed to identify. Meticulous, professional, and transparent.",
     rating: 5,
   },
   {
     name: "James L.",
     location: "Gloucester",
-    quote: "Had a full shower installation done. The attention to detail is brilliant. He clearly takes pride in his work. Highly recommended.",
+    quote: "Commissioned Tom for a sophisticated master bathroom suite installation. The level of architectural precision and finish is outstanding. He is a master of his craft.",
     rating: 5,
   },
   {
     name: "Emily R.",
     location: "Cheltenham",
-    quote: "Reliable and trustworthy. Tom turned up exactly when he said he would and left the place spotless. 10/10 service.",
+    quote: "Unparalleled reliability. The project was executed with clinical efficiency and the site was left in pristine condition. The benchmark for trade services.",
     rating: 5,
   },
 ];

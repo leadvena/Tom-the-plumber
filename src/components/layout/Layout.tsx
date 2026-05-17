@@ -31,7 +31,7 @@ export default function Layout({ children, title, description }: LayoutProps) {
               "@type": "LocalBusiness",
               "name": "Tom The Plumber",
               "description": "${description || defaultDesc}",
-              "image": "/src/assets/images/hero_plumbing_background_1778991760422.png",
+              "image": "/images/hero_plumbing_background_1778991760422.png",
               "telephone": "01242 000 000",
               "address": {
                 "@type": "PostalAddress",

@@ -8,7 +8,7 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/hero_plumbing_background_1778991760422.png"
+          src="/images/hero_plumbing_background_1778991760422.png"
           alt="Professional Plumbing Background"
           className="w-full h-full object-cover opacity-30"
           referrerPolicy="no-referrer"

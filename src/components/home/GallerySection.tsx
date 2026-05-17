@@ -4,27 +4,27 @@ import { Eye, Check } from 'lucide-react';
 const galleryItems = [
   {
     title: "New Shower Install",
-    image: "/src/assets/images/shower_installation_gallery_1778991815677.png",
+    image: "/images/shower_installation_gallery_1778991815677.png",
   },
   {
     title: "Full Bathroom Fit",
-    image: "/src/assets/images/bathroom_renovation_gallery_1778991796674.png",
+    image: "/images/bathroom_renovation_gallery_1778991796674.png",
   },
   {
     title: "Leak Repair",
-    image: "/src/assets/images/plumbing_fixing_leak_1778991830457.png",
+    image: "/images/plumbing_fixing_leak_1778991830457.png",
   },
   {
     title: "Classic Suite Install",
-    image: "/src/assets/images/classic_bathroom_suite_gallery_1778993354040.png",
+    image: "/images/classic_bathroom_suite_gallery_1778993354040.png",
   },
   {
     title: "Kitchen Plumbing",
-    image: "/src/assets/images/modern_kitchen_plumbing_gallery_1778993374564.png",
+    image: "/images/modern_kitchen_plumbing_gallery_1778993374564.png",
   },
   {
     title: "Under-sink Precision",
-    image: "/src/assets/images/undersink_pipework_detail_gallery_1778993394194.png",
+    image: "/images/undersink_pipework_detail_gallery_1778993394194.png",
   },
 ];
 

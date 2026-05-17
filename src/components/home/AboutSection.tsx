@@ -15,7 +15,7 @@ export default function AboutSection() {
           >
             <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative z-10 border-4 border-white">
               <img
-                src="/src/assets/images/tom_the_plumber_at_work_1778991778884.png"
+                src="/images/tom_the_plumber_at_work_1778991778884.png"
                 alt="Tom working on plumbing"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
