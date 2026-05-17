@@ -1,0 +1,8 @@
+{
+  "name": "Tom The Plumber - Cheltenham & Gloucester",
+  "description": "Premium plumbing services in Cheltenham and Gloucester. 10 years experience, trusted local craftsman for leaks, installs, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
