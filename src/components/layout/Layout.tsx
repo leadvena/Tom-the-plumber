@@ -28,7 +28,7 @@ export default function Layout({ children, title, description }: LayoutProps) {
 
       <Navbar />
       
-      <main className="flex-grow pt-20 overflow-hidden">
+      <main className="flex-grow overflow-hidden">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}

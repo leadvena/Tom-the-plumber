@@ -8,7 +8,7 @@ export default function Contact() {
       title="Get a Quote"
       description="Contact Tom The Plumber today for a free quote on any plumbing job in Cheltenham or Gloucester."
     >
-      <div className="bg-navy pt-20 px-4">
+      <div className="bg-navy pt-32 pb-10 px-4">
         <div className="max-w-7xl mx-auto text-center">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}

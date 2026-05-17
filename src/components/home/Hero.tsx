@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center bg-navy overflow-hidden">
+    <section className="relative min-h-[90vh] flex items-center bg-navy overflow-hidden pt-20">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
