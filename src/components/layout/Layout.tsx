@@ -24,6 +24,31 @@ export default function Layout({ children, title, description }: LayoutProps) {
         <meta property="og:description" content={description || defaultDesc} />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">
+          {`
+            {
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "name": "Tom The Plumber",
+              "description": "${description || defaultDesc}",
+              "image": "/src/assets/images/hero_plumbing_background_1778991760422.png",
+              "telephone": "01242 000 000",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Cheltenham",
+                "addressRegion": "Gloucestershire",
+                "addressCountry": "GB"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 51.8996,
+                "longitude": -2.0784
+              },
+              "url": "${window.location.origin}",
+              "priceRange": "££"
+            }
+          `}
+        </script>
       </Helmet>
 
       <Navbar />

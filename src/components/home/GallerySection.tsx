@@ -16,15 +16,15 @@ const galleryItems = [
   },
   {
     title: "Classic Suite Install",
-    image: "https://picsum.photos/seed/bathroom2/800/800",
+    image: "/src/assets/images/classic_bathroom_suite_gallery_1778993354040.png",
   },
   {
     title: "Kitchen Plumbing",
-    image: "https://picsum.photos/seed/plumbing2/800/800",
+    image: "/src/assets/images/modern_kitchen_plumbing_gallery_1778993374564.png",
   },
   {
     title: "Under-sink Precision",
-    image: "https://picsum.photos/seed/plumbing3/800/800",
+    image: "/src/assets/images/undersink_pipework_detail_gallery_1778993394194.png",
   },
 ];
 
